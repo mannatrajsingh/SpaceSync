@@ -132,19 +132,3 @@ to create required database triggers and configurations.
 * Admin Dashboard
 * Group Management
 
-## Future Enhancements
-
-* Online payment integration
-* Recommendation system
-* Real-time booking updates
-* Email notifications
-* Analytics dashboard
-* Mobile application support
-
-## Contributors
-
-* Mannat Raj Singh
-
-## License
-
-This project is developed for educational and academic purposes.
